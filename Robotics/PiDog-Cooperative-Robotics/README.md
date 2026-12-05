@@ -23,3 +23,10 @@ Future Improvements
 Improved object tracking
 Enhanced robot-to-robot communication
 Additional autonomous behaviors
+
+Project Gallery
+PiDog Project Photos
+
+ pidog1.jpeg
+
+ pidoggroup.png
