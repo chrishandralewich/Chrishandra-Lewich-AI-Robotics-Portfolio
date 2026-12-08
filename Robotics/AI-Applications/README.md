@@ -31,3 +31,14 @@ Automated recall monitoring
 Expanded AI recommendation capabilities
 Enhanced user experience
 Additional food safety integrations
+
+Featured Research
+Recall Source Evaluation
+I conducted research evaluating FDA and USDA food recall sources for potential SmartPantry integration. The analysis examined reliability, data completeness, automation suitability, and limitations associated with recall matching.
+
+Key findings included:
+
+FDA openFDA Food Enforcement API was the strongest candidate for automated recall monitoring.
+Recall records often lack UPC or lot-level identifiers.
+Product matching requires careful handling of uncertainty.
+Multiple classification levels should be used when recall identification cannot be fully verified.
