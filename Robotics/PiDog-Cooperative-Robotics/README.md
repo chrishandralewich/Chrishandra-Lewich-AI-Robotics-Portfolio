@@ -27,6 +27,6 @@ Additional autonomous behaviors
 Project Gallery
 PiDog Project Photos
 
- pidog1.jpeg
+ Photos/PHOTO_pidog1.jpeg
 
- pidoggroup.png
+ Photos/PHOTO_pidoggroup.png
